@@ -1,10 +1,10 @@
 # Day 1: The alert queue
 
-What I built: ...
+What I built: I built a Python-based SOC alert queue processor that reads security alerts from a JSON file and counts them by rule and severity.
 
-What it printed: ...
+What it printed: It printed the company details, total number of alerts, the first alert, severity-wise counts, rule-wise counts and an overall alert summary.
 
-What I learned: ...
+What I learned: I learned how a SOC team monitors security alerts and how to identify alerts using their rule, severity, host and source IP address.
 
 ![output](output_day1.png)
 
