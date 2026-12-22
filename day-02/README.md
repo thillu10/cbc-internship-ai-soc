@@ -1,10 +1,10 @@
 # Day 2: Triage: what first?
 
-What I built: ...
+What I built: I built a Python-based SOC alert triage script (triage.py) that scores each security alert using its severity, host value, and blocklist status, then ranks the top 5 alerts to investigate first while separating low-score noise.
 
-What it printed: ...
+What it printed: It printed the top 5 highest-scoring alerts (with each alert's score, timestamp, rule, host, and source IP) followed by a summary showing the top alert, its score, and how many total alerts were counted as low-score noise (score <= 4).
 
-What I learned: ...
+What I learned: I learned how SOC analysts prioritize alerts using a risk-based scoring formula instead of checking them one by one, so critical threats on high-value hosts get attention first. For a false positive, I would close a low-severity alert on a low-value host from a non-blocklisted IP (such as [replace with a low-score alert rule from your set]), because its low score indicates routine background noise rather than an active threat.
 
 ![output](output_day2.png)
 
