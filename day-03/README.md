@@ -1,10 +1,10 @@
 # Day 3: Brute force
 
-What I built: ...
+What I built: I built a Python-based brute-force detection script (brute_force.py) that parses authentication logs, counts failed sign-ins per source IP within 10-minute time windows, and flags any IP with 5 or more failed attempts as a potential brute-force attack.
 
-What it printed: ...
+What it printed:It printed Normal fails (people mistyping) stay under the line: 4 and Summary: 0 address(es) with brute force: none, showing that none of the failed sign-in windows in Set 2 crossed the threshold of 5 attempts.
 
-What I learned: ...
+What I learned:I learned how to detect brute-force attacks by counting failed logins per IP in 10-minute windows. Lowering the threshold from 5 to 3 can trigger false positives from normal users mistyping passwords, showing why choosing the right threshold matters. 
 
 ![output](output_day3.png)
 
