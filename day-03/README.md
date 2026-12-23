@@ -4,8 +4,7 @@ What I built: I built a Python-based brute-force detection script (brute_force.p
 
 What it printed:It printed Normal fails (people mistyping) stay under the line: 4 and Summary: 0 address(es) with brute force: none, showing that none of the failed sign-in windows in Set 2 crossed the threshold of 5 attempts.
 
-What I learned:I learned how to detect brute-force attacks by counting failed logins per IP in 10-minute windows. Lowering the threshold from 5 to 3 can trigger false positives from normal users mistyping passwords, showing why choosing the right threshold matters. 
-
+What I learned:I learned how to detect brute-force attacks by counting failed logins per IP in 10-minute windows. When I lowered the threshold from 5 to 3, no new alerts appeared because all failed attempts in my set stayed below 3, confirming they were just normal mistyped logins and not real attacks.
 ![output](output_day3.png)
 
 > How: open Day 3 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day3.png (that exact name) so the picture line shows it.
