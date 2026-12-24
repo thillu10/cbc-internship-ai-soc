@@ -1,10 +1,10 @@
 # Day 4: Success after failure
 
-What I built: ...
+What I built:I built a Python script (success_after_fail.py) that scans authentication logs for Kumar Mobiles to detect account takeovers by finding any successful sign-in that happens right after 5 or more failed attempts from the same IP and username.
 
-What it printed: ...
+What it printed: It printed Next steps (wait for a human yes): reset the password, end the sessions, block the address. and Summary: 0 suspicious success(es), showing that no account in Set 2 was taken over.
 
-What I learned: ...
+What I learned:I learned that a successful login right after repeated failures likely means an account was taken over. After human approval, the 3 next steps are: reset the password, end active sessions, and block the attacker's IP address.
 
 ![output](output_day4.png)
 
