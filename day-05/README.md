@@ -1,10 +1,10 @@
 # Day 5: Web attacks
 
-What I built: ...
+What I built:I built a Python script (web_attacks.py) that scans web server logs using regular expressions to detect SQL injection, cross-site scripting (XSS), and path traversal attacks, then counts the hits per attack type and identifies the top attacker IP.
 
-What it printed: ...
+What it printed:It printed the first sample request for each attack type, the counts (SQL injection: 9, XSS: 3, Path traversal: 3), and the summary: 15 attack requests (3 types), most from 203.0.113.235.
 
-What I learned: ...
+What I learned:I learned how to spot common web attacks in server logs using regex patterns. I also learned how to add a custom detection rule like r"sleep\(" to catch time-based SQL injection attempts (e.g., /products?id=1 AND sleep(5)). 
 
 ![output](output_day5.png)
 
