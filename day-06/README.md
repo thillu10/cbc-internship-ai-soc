@@ -1,10 +1,10 @@
 # Day 6: Threat intel
 
-What I built: ...
+What I built:I built a Python script (threat_intel.py) that checks all external IP addresses seen across authentication (auth), web (web), and firewall (fw) logs against a shared threat intelligence blocklist.
 
-What it printed: ...
+What it printed:It checked 244 unique addresses against a blocklist of 13 IPs and found 1 match: 203.0.113.235, which appeared in both fw and web logs.
 
-What I learned: ...
+What I learned: I learned how SOC teams use shared threat intelligence blocklists to quickly spot known attackers across multiple log sources. I also learned that having no match does not mean an IP is safe, because brand-new attackers are not on any blocklist yet. 
 
 ![output](output_day6.png)
 
