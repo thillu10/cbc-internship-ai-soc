@@ -1,10 +1,10 @@
 # Day 7: One timeline
 
-What I built: ...
+What I built:I built a Python script that puts the auth, web, and firewall logs together into one timeline for the Kumar Mobiles incident. It starts by looking for the biggest upload (over 300,000 bytes) to find the suspect IP and host, then pulls every matching line from all 3 logs and sorts them by time.
 
-What it printed: ...
+What it printed: It printed the first 12 web attack requests from `203.0.113.235` (SQL injection, XSS, path traversal, and `/admin` checks), noted `... 11 more`, and gave the summary: `23 events in the timeline from 16:12:00 to 16:23:40`.
 
-What I learned: ...
+What I learned: I learned that starting from the biggest clue and sorting all related events by time makes it much easier to see what actually happened during an incident.
 
 ![output](output_day7.png)
 
