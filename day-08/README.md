@@ -1,10 +1,10 @@
 # Day 8: MITRE ATT&CK
 
-What I built: ...
+What I built:I built a Python script (attack_map.py) that analyses authentication (auth), web (web), and firewall (fw) logs to identify suspicious activities and map them to MITRE ATT&CK techniques.
 
-What it printed: ...
+What it printed:It detected 3 suspicious security findings, including SQL Injection in web logs, successful access to the /admin page, and 5 large file uploads to an external address. The findings were mapped to MITRE ATT&CK techniques T1190 and T1048.
 
-What I learned: ...
+What I learned:I learned how SOC analysts analyse different log sources to identify potential cyberattacks. I also learned how to use Python conditions and regular expressions to detect suspicious patterns and map security findings to MITRE ATT&CK techniques.
 
 ![output](output_day8.png)
 
