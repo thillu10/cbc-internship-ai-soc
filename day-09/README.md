@@ -1,10 +1,10 @@
 # Day 9: Data leaving the company
 
-What I built: ...
+What I built:I built a Python script (exfil.py) to analyse firewall logs and calculate the total data transferred from each internal host to external addresses. It identifies unusually large data transfers that may indicate data exfiltration.
 
-What it printed: ...
+What it printed:The script calculated a typical host-to-address transfer of 19,124 bytes and detected 1 suspicious transfer. Host web-01 sent 2.9 MB of data to the external address 203.0.113.235.
 
-What I learned: ...
+What I learned:I learned how SOC analysts monitor outgoing network traffic to identify possible data theft. I also learned how to use Python dictionaries and byte calculations to track data transfers and detect unusually large uploads.
 
 ![output](output_day9.png)
 
