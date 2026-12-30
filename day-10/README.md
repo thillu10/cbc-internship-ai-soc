@@ -1,10 +1,10 @@
 # Day 10: AI drafts, you verify
 
-What I built: ...
+What I built:I built a Python script (ai_report.py) that generates an AI-based SOC incident summary using security log data. The script identifies large data uploads from company hosts to external IP addresses and creates an incident report. It also verifies whether the generated report contains accurate information from the original evidence.
 
-What it printed: ...
+What it printed:Generated an incident summary showing 5 large uploads (2.9 MB) from host "web-01" to external IP 203.0.113.235. The report verification found 0 incorrect items and successfully caught the fake IP 10.9.9.9.
 
-What I learned: ...
+What I learned:I learned how AI can generate SOC incident reports using security log data. I also understood how to verify AI-generated reports by checking IP addresses and timestamps against the original evidence. This helps prevent incorrect information from being included in security incident reports.
 
 ![output](output_day10.png)
 
