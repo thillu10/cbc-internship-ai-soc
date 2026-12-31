@@ -1,10 +1,10 @@
 # Day 11: Project: the triage bot spec
 
-What I built: ...
+What I built:I built a Python script (spec.py) that creates a project specification (SPEC.md) for a SOC Triage Bot. It defines how the bot reads sign-in, web and firewall logs, detects suspicious activities, classifies incidents and drafts responses.
 
-What it printed: ...
+What it printed:It generated the SOC Triage Bot specification for Kumar Mobiles, Madurai, with 6 detection rules, 4 incident types, 3 security rules and 2 performance measures.
 
-What I learned: ...
+What I learned:I learned how to plan a SOC automation project before writing the actual code. I understood how to identify brute-force attacks, account takeovers, web attacks, data exfiltration, unusual login times and password spraying. I also learned why human approval is important before taking containment actions.
 
 ![output](output_day11.png)
 
