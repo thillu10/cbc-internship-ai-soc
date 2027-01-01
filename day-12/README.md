@@ -1,10 +1,10 @@
 # Day 12: Project: detections + tests
 
-What I built: ...
+What I built:I built a Python detection script (detect.py) for a SOC Triage Bot. It analyzes authentication, web and firewall logs to identify suspicious activities such as brute-force attacks, web attacks, account takeovers, unusual login times and data exfiltration. I also created a test script to check whether the detection system works correctly.
 
-What it printed: ...
+What it printed:It printed the results of 9 test cases, and all 9 tests passed successfully. The system correctly identified brute-force attacks, web attacks, insider incidents and normal activities without reporting false incidents.
 
-What I learned: ...
+What I learned:I learned how to identify different security incidents by analyzing log data. I understood how to use Python dictionaries, regular expressions and detection rules to find suspicious activities. I also learned how to test a security detection system and verify that it gives the expected results.
 
 ![output](output_day12.png)
 
